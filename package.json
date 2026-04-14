@@ -1,0 +1,18 @@
+{
+  "name": "job-outreach-mailer",
+  "version": "1.0.0",
+  "description": "Send job opening outreach emails to HR contacts",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dry-run": "DRY_RUN=true node src/index.js",
+    "send": "DRY_RUN=false node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "nodemailer": "^8.0.5"
+  }
+}
